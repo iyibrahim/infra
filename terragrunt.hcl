@@ -1,7 +1,7 @@
 locals {
-  project = "my-gcp-project-id"   # change this before running
+  project = "dnstest-475317"   # change this before running
   region  = "us-central1"
-  backend_bucket_name = "my-tfstate-bucket-unique-12345" # change to globally unique name
+  backend_bucket_name = "my-tfstate-dnstest-475317" # change to globally unique name
 }
 
 remote_state {
